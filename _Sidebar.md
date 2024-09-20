@@ -1,4 +1,4 @@
 este es el sidebar
 
-[[Home]]
-[[Paginas 1]]
+* [[Home]]
+* [[Paginas 1]]
